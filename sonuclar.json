@@ -1,0 +1,128 @@
+[
+  {
+    "karsilastirma": [
+      {
+        "rol": "Kontrol edilen ürün",
+        "maktech_no": "99000002",
+        "urun": "Hediyelik Spesiyal Çikolata",
+        "benzerlik_yuzde": 91.6,
+        "referans": "99000002_urun_ust.jpg"
+      },
+      {
+        "rol": "1. alternatif",
+        "maktech_no": "99000010",
+        "urun": "Lokum",
+        "benzerlik_yuzde": 55.79,
+        "referans": "99000010_urun_on.jpg"
+      },
+      {
+        "rol": "2. alternatif",
+        "maktech_no": "99000003",
+        "urun": "Sade-Kakaolu Dondurma (500 G.)",
+        "benzerlik_yuzde": 52.53,
+        "referans": "99000003_koli_sol.jpg"
+      }
+    ],
+    "urun": "Hediyelik Spesiyal Çikolata",
+    "karar": "Ürün eşleşti",
+    "gerekce": "Görsel benzerlik ve puan farkı yeterli.",
+    "benzerlik": 0.916,
+    "referans": "99000002_urun_ust.jpg",
+    "diger_urun": "Lokum",
+    "diger_benzerlik": 0.5579,
+    "diger_referans": "99000010_urun_on.jpg",
+    "fark": 0.358,
+    "ocr_urunleri": [
+      "Hediyelik Spesiyal Çikolata"
+    ],
+    "ocr_metin": "Hediyelik Spesiyal Çikolata",
+    "ocr_donus": 0,
+    "ocr_dusuk_guven": "",
+    "ocr_olasi_urunler": [],
+    "dosya": "test/01.png"
+  },
+  {
+    "karsilastirma": [
+      {
+        "rol": "Kontrol edilen ürün",
+        "maktech_no": "99000008",
+        "urun": "Tahin",
+        "benzerlik_yuzde": 62.81,
+        "referans": "99000008_koli_sag.jpg"
+      },
+      {
+        "rol": "1. alternatif",
+        "maktech_no": "99000007",
+        "urun": "Çiğ Badem",
+        "benzerlik_yuzde": 87.28,
+        "referans": "99000007_koli_sag.jpg"
+      },
+      {
+        "rol": "2. alternatif",
+        "maktech_no": "120090104",
+        "urun": "Hurma Özü (640 Gr.)",
+        "benzerlik_yuzde": 72.33,
+        "referans": "120090104_koli_sol.jpg"
+      }
+    ],
+    "urun": "Tahin",
+    "karar": "Farklı ürün olabilir",
+    "gerekce": "Başka bir ürünün referansı belirgin biçimde daha yakın.",
+    "benzerlik": 0.6281,
+    "referans": "99000008_koli_sag.jpg",
+    "diger_urun": "Çiğ Badem",
+    "diger_benzerlik": 0.8728,
+    "diger_referans": "99000007_koli_sag.jpg",
+    "fark": -0.2447,
+    "ocr_urunleri": [
+      "Çiğ Badem"
+    ],
+    "ocr_metin": "Çiğ Badem",
+    "ocr_donus": 0,
+    "ocr_dusuk_guven": "",
+    "ocr_olasi_urunler": [],
+    "dosya": "test/02.png"
+  },
+  {
+    "karsilastirma": [
+      {
+        "rol": "Kontrol edilen ürün",
+        "maktech_no": "99000003",
+        "urun": "Sade-Kakaolu Dondurma (500 G.)",
+        "benzerlik_yuzde": 51.55,
+        "referans": "99000003_urun_arka.jpg"
+      },
+      {
+        "rol": "1. alternatif",
+        "maktech_no": "99000005",
+        "urun": "Gün Kurusu Kayısı",
+        "benzerlik_yuzde": 32.46,
+        "referans": "99000005_urun_ust.jpg"
+      },
+      {
+        "rol": "2. alternatif",
+        "maktech_no": "99000010",
+        "urun": "Lokum",
+        "benzerlik_yuzde": 31.77,
+        "referans": "99000010_urun_arka.jpg"
+      }
+    ],
+    "urun": "Sade-Kakaolu Dondurma (500 G.)",
+    "karar": "Ayırt edilemedi",
+    "gerekce": "Etikette ürün adını destekleyen düşük güvenli okumalar var. Manuel inceleme gerekiyor.",
+    "benzerlik": 0.5155,
+    "referans": "99000003_urun_arka.jpg",
+    "diger_urun": "Gün Kurusu Kayısı",
+    "diger_benzerlik": 0.3246,
+    "diger_referans": "99000005_urun_ust.jpg",
+    "fark": 0.1909,
+    "ocr_urunleri": [],
+    "ocr_metin": "8 ONDURMA DONDURMA   DONDURMA ade&kakaolu 1",
+    "ocr_donus": 90,
+    "ocr_dusuk_guven": "9 MAKRII Sade€ Kakaolu Sade& Kakaolu 2",
+    "ocr_olasi_urunler": [
+      "Sade-Kakaolu Dondurma (500 G.)"
+    ],
+    "dosya": "test/03.webp"
+  }
+]
